@@ -1,3 +1,7 @@
 <resources>
     <string name="app_name">pawconnect-android</string>
+    <string-array name="roles">
+        <item>Pet Owner</item>
+        <item>Vet</item>
+    </string-array>
 </resources>
