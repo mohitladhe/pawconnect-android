@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Brand Colors (Vibrant for Dark Mode) -->
+    <color name="paw_primary">#80CBC4</color> <!-- Pastel Teal -->
+    <color name="paw_primary_light">#1D3535</color> <!-- Deep Forest Surface -->
+    <color name="paw_secondary">#FFCC80</color> <!-- Pastel Orange -->
+    <color name="paw_secondary_light">#352A1D</color> <!-- Deep Amber Surface -->
+
+    <!-- Emotional Accents -->
+    <color name="paw_accent_love">#F48FB1</color>
+    <color name="paw_accent_soft">#3D262B</color>
+
+    <!-- Neutral Palette (Premium Dark) -->
+    <color name="paw_bg">#121212</color> <!-- Material Dark Background -->
+    <color name="paw_card_bg">#1E1E1E</color> <!-- Material Surface -->
+    <color name="paw_text_primary">#FFFFFF</color>
+    <color name="paw_text_secondary">#B0B0B0</color>
+    <color name="paw_divider">#2C2C2C</color>
+
+    <!-- Hardcoded colors extracted -->
+    <color name="paw_hint_color">#757575</color>
+    <color name="paw_border_color">#333333</color>
+    <color name="paw_icon_dark">#FFFFFF</color>
+    <color name="paw_overlay_white">#1AFFFFFF</color>
+
+    <!-- Functional Colors -->
+    <color name="paw_emergency">#EF5350</color> <!-- Softer Red for Dark Mode -->
+    <color name="white">#1E1E1E</color> <!-- Maps to Surface -->
+    <color name="black">#FFFFFF</color> <!-- Maps to Text -->
+
+    <!-- Additional Colors for Compatibility -->
+    <color name="paw_orange">#FFCC80</color>
+    <color name="paw_teal_light">#1D3535</color>
+    <color name="divider_color">#2C2C2C</color>
+
+    <!-- Training Hub Colors -->
+    <color name="training_hub_bg">#232946</color>
+    <color name="training_hub_icon">#B8C1EC</color>
+</resources>
